@@ -1,0 +1,50 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #000000;
+}
+
+header {
+    background-color: #222;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+article {
+    max-width: 900px;
+    margin: 30px auto;
+    background: white;
+    padding: 25px;
+    border-radius: 8px;
+}
+
+img {
+    width: 250px;
+    height: 250px;
+margin-left: 40%;
+    border-radius: 6px;
+    margin-bottom: 20px;
+    box-shadow: red 0 0 10px, red 0 0 10px, red 0 0 20px, red 0 0 0px;
+}
+
+
+
+h2 {
+    color: #333;
+}
+
+p {
+    color: #555;
+    line-height: 1.6;
+}
+.glow{
+    color: #0c4402;
+    text-shadow: 0 0 5px #14bcff, 0 0 10px #14ffeb, 0 0 20px #39ff14, 0 0 40px #39ff14;
+}
+.glow-article{
+    color: aqua;
+    text-shadow: rgb(16, 179, 201) 0 0 0px, rgb(112, 216, 202) 0 0 0px, rgb(31, 160, 143) 0 0 0px, rgb(112, 209, 216) 0 0 40px;
+}
+
+

@@ -1,0 +1,83 @@
+body{
+    background-color: rgb(0, 0, 0);
+}
+img{
+    width: 150px;
+    border-radius: 45px;
+    margin-left: 45%;
+}
+
+hr{
+    height: 10px;
+    border-radius: 45px;
+    background-color: rgb(80, 56, 56);
+    border: none;
+}
+button{
+    background-color: rgb(209, 34, 34);
+    color: rgb(0, 0, 0);
+    font-size: 20px;
+    border-radius: 15px;
+    padding: 10px;
+    margin-left: 47%;
+}
+h1{
+    font-family: cursive;
+    color: rgb(183, 221, 12);
+    margin-left: 47%;
+}
+
+h3{
+ font-size: 25px;
+    font-family: cursive;
+    color: antiquewhite;
+    margin-left: 40%;
+}
+div{
+    font-size: 29px;
+    font-family: cursive;
+    margin-left: 42%;
+}
+.hover-button:hover{
+    background-color: rgb(207, 8, 124);
+    color: white;
+    cursor: pointer;
+    box-shadow: 5px 20px 80px rgb(233, 53, 83);
+    transform: scale(1.15);
+}
+.hover-button{
+    width: 120px;
+    transition: all 0.5s ease, box-shadow 0.5s ease;
+}
+.hover-image:hover {
+  transform: scale(1.15);     
+  box-shadow: 0px 30px 80px rgba(0, 183, 255, 0.3); 
+}
+.hover-image {
+    width: 150px;
+    border-radius: 45px;
+    transition: transform 0.5s ease, box-shadow 0.5s ease;
+}
+
+.glow-link:hover {
+  color: #2eb4cc;
+  text-shadow: 0 0 10px #2ecc63, 0 0 20px #2ecc55, 0 0 30px #33cc2e; 
+}
+
+.glow-article:hover{
+    color: rgb(205, 50, 50);
+    text-shadow: yellowgreen 0 0 10px, yellowgreen 0 0 20px, yellowgreen 0 0 30px, yellowgreen 0 0 40px;
+}
+
+.glow{
+    color: rgb(255, 0, 0);
+    text-shadow: red 0 0 10px, red 0 0 20px, red 0 0 30px, red 0 0 40px;
+}
+.glow:hover{
+    color: rgb(0, 255, 255);
+    text-shadow: cyan 0 0 10px, cyan 0 0 20px, cyan 0 0 30px, cyan 0 0 40px;
+}
+.glow-hr{
+    background-color: rgb(0, 0, 0);
+    box-shadow: rgb(16, 192, 192) 0 0 0px, rgb(255, 255, 255) 0 0 0px, rgb(2, 255, 255) 0 0 20px, rgb(255, 255, 255) 0 0 0px;
+}
